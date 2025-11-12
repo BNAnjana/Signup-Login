@@ -7,3 +7,17 @@ function signup(userName){
         return "Signup Successfull, Please Login";
     }
 }
+
+function login(userName, password){
+    let users = ["Ram", "Anand", "Venu"];
+    let correctPassword = "Emp@123;"
+    if(users.includes(userName)){
+        if(password === correctPassword){
+            return "Login Successfull...";
+        }else{
+            return "Wrong Password...";
+        }
+    }else{
+        return "User Not Found, Please Signup";
+    }
+}
